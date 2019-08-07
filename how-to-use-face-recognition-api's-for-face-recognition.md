@@ -60,7 +60,8 @@ int main(int argc, char** argv){
 
 **You can find the source code along with the necessary files for compilation below:**
 
-[sample-facerecognize.tar.gz](uploads/e79a885537fbd820ebce0e2203073e4f/sample-facerecognize.tar.gz)
+[sample-facerecognize.tar.gz](https://drive.google.com/open?id=18g5F0NewoIYLOlW9N6LRkTuSnNeP511K)
+
 
 **To compile this code run the following command:**
 
