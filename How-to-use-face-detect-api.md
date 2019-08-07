@@ -50,7 +50,7 @@ cd sample-facedetect
 
 **Expected Output:**
 
-
+![Output](https://github.com/shunyaos/shunyaface/blob/master/demo/output.png)
 
 ## API
 
