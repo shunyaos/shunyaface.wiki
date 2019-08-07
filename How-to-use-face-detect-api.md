@@ -50,7 +50,7 @@ cd sample-facedetect
 
 **Expected Output:**
 
-![Output](https://drive.google.com/open?id=1z2IbIYsBnm2KV5XeJu92DOWP5_3uHtZ4)
+
 
 ## API
 
