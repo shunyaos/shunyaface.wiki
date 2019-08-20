@@ -36,4 +36,4 @@ You have **2 options** now :
 
 Option 1 : Run the example [code](https://github.com/shunyaos/shunyaface/wiki/How-to-use-face-detect-api) 
 
-Option 2 : Write your own using [api](https://github.com/shunyaos/shunyaface/wiki/face-detection-and-recognition-api's-list-and-description)
+Option 2 : Write your own using the [api's](https://github.com/shunyaos/shunyaface/wiki/face-detection-and-recognition-api's-list-and-description)
