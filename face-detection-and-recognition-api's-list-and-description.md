@@ -1,19 +1,19 @@
 # Shunyaface API list and description
 
-## Face Detection API
+## Face Detection API - Beta
 
 | **API** | **Description** | **Details** |
 | ------ | ------ | ------ |
 | `detect()`| detects a face and returns a frame with a bounding box on the face and facial landmarks plotted on it.| [Read More](#detect ) |
 |`face_features()` | detects a face and returns the co-ordinates of the bounding box on the face and facial landmarks plotted on the frame | [Read More](#face_features ) |
 
-## Face Recogntion API
+## Face Recogntion API - Alpha (Developer testing only) 
 | **API** | **Description** | **Details** |
 | ------ | ------ | ------ |
 | `embeddings()` | Returns embeddings for frame which is 128-D vector  | [Read More](#embeddings) |
 | `same_face()` | returns true if two images belong to same person. | [Read More](#same_face) |
 
-## Database API
+## Database API - Alpha (Developer testing only) 
 
 | **API** | **Description** | **Details** |
 | ------ | ------ | ------ |
@@ -21,11 +21,14 @@
 | `find_face()`| find face from database.| [Read More](#find_face) |
 | `db_flush()`| flushes the database entries.| [Read More](#db_flush) |
 
-## Continuous API
+## Continuous API - Alpha (Developer testing only) 
 | **API** | **Description** | **Details** |
 | ------ | ------ | ------ |
 | `webcam_loop()` | performs face detection in while loop | [Read More](#webcam_loop)|
 
+---
+
+# Detailed API description
 
 ## Face Detection API
 
