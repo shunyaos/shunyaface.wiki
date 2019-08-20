@@ -1,78 +1,13 @@
-# Using Face Detection with the Shunyaface
+# Using Face Detection with the Shunyaface Library
 
-## Code example
+Code 1) **Title : Continuous Face detection in active camera feed**
+ 
+**Alert : Usually runs for only 6 seconds because it processes 100 frames with a face in each and it exhausts the trial api.**
 
-**Here is a sample code which reads an image and plots a bounding box on the face and also plots the facial landmarks such as lips and the eyes**
+Here is the [Link to the code](https://github.com/shunyaos/shunyaface/tree/master/examples/example-facedetect). The README contains the description and steps to run the program.
 
-``` 
-// Header file for Shunyaface(Face-Recognition/Detection)
-#include "shunyaface.h"
-#include "opencv2/opencv.hpp"
-#include <bits/stdc++.h>
-#include "fstream"
-using namespace std;
-using namespace cv;
-int main(int argc, char** argv){
-	// Create instance of class FaceRec
-	FaceRec facerec;
-	Mat frame;
-	Mat frame2;
-	// Read the image using OpenCV			
-	frame = imread("roger2.jpg", CV_LOAD_IMAGE_COLOR);
-	// Pass the frame to the detect function which will return the frame with a bounding-box on the face and points on the lips and eyes
-	frame2 = facerec.detect(frame); 
-	// Display the frame to the user
-	imshow("face-detect", frame2);
-	waitKey(0);
-	return(0);
-}
-```
+Code 2) **Title : Detects 100 faces via a folder of images and shows on imshow whenever face is detected**
 
-**You can find the source code here along with the necessary files for compilation below:**
+**Alert : Currently configured to detect minimum face size of 80 pixels**
 
-[sample-facedetect.tar.gz](https://drive.google.com/open?id=1a-bMYAAD1x6B9Rcm8RgM0LbNZn20IJ9I)
-
-**To compile this code run the following command:**
-
-``` shell
-tar -xvzf sample-facedetect.tar.gz
-cd sample-facedetect
-./setup.sh
-```
-
-**Note: You need to have cmake and face-rec installed**
-
-**To run this code run the following command:**
-
-``` shell
-./build/facedetect
-```
-
-**Expected Output:**
-
-![Output](https://github.com/shunyaos/shunyaface/blob/master/demo/output.png)
-
-## API
-
-### `detect()`
-
-**Description** : Detects a face and plots a bounding box(on the detected face) and facial landmarks(eyes and ends of the lips) on the given frame
-
-**Parameters**  
-
-*  `frame`(Mat) - A frame captured or read from OpenCV 
-
-**Return-type** : cv::Mat
-
-**Returns**: frame having bounding box and facial landmarks plotted on it
-
-**Usage** :
-
-```
-Facerec facerec  //create an instance of class FaceRec
-cv::Mat frame  
-second_frame = facerec.detect (frame); //call detect using facerec instance
-//the frame above given is raw frame
-```
-
----
+Here is the [Link to the code](https://github.com/shunyaos/shunyaface/tree/master/examples/example2-facedetect). The README contains the description and steps to run the program.
