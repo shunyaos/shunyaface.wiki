@@ -5,7 +5,7 @@
 You need Shunya OS installed on your favorite Development device. 
 
 For instructions on "How to install Shunya OS on my favorite device"
-1. Goto [Install Shunya OS on my favorite device](http://docs.shunyaos.org/)
+1. Goto [Install Shunya OS on my favorite device](http://releases.shunyaos.org/)
 2. Select your favorite device.
 3. Follow Steps given in the `Flashing Shunya OS` section.    
 
