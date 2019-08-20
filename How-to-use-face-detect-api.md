@@ -6,6 +6,8 @@ Code 1) **Title : Continuous Face detection in active camera feed**
 
 Here is the [Link to the code](https://github.com/shunyaos/shunyaface/tree/master/examples/example-facedetect). The README contains the description and steps to run the program.
 
+---
+
 Code 2) **Title : Detects 100 faces via a folder of images and shows on imshow whenever face is detected**
 
 **Alert : Currently configured to detect minimum face size of 80 pixels**
