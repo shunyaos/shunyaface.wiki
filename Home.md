@@ -11,4 +11,4 @@
 | ------ | ------ |
 |[How to install ShunyaFace](https://github.com/shunyaos/shunyaface/wiki/installing-shunyaface-library-on-Shunya-OS) | Install Shunyaface(Face Detection/Recognition Library) on Shunya OS |
 |[Sample codes for Face detection](https://github.com/shunyaos/shunyaface/wiki/How-to-use-face-detect-api) | Example codes for face detection and API description of API's used in the example code | 
-|[Full list of available API's](https://github.com/shunyaos/shunyaface/wiki/face-recognition-and-detection-api's-list-and-description) | API Documentation |
+|[Full list of available API's](https://github.com/shunyaos/shunyaface/wiki/face-detection-and-recognition-api's-list-and-description) | API Documentation |
