@@ -1,35 +1,64 @@
-# How to install Shunyaface(Face-Recognition/Detection library) on Shunya OS
+# How to install Shunyaface(Face-Recognition/Detection library) on RPI
 
-## Pre-requisites
+Shunya Face (Face-Recognition/Detection library) is built on top of Shunya OS.
+Shunya OS is an linux-based OS that runs on your hardware, it light-weight and configurable.
+Shunya OS comes pre-installed with Shunya Face (Face-Recognition/Detection library). 
 
-You need Shunya OS installed on your favorite Development device. 
+### What will you need. 
+1. Chosen board and its peripherals
+2. microSD card Reader/Adapter and microSD card  
+3. Laptop/PC 
 
-For instructions on "How to install Shunya OS on my favorite device"
-1. Goto [Install Shunya OS on my favorite device](http://shunyaos.org/beta-release/)
-2. Select your favorite device.
-3. Follow Steps given in the Documentation link for your board (Flashing the image section).    
+### Install Etcher 
 
-## Install Face-Recognition/Detection library using Package Manager
- 
-Boot into Shunya OS and connect to the internet using the command:
+Etcher allows you to Flash Shunya OS on the micro-SD card.
 
-```shell
-$ sudo nmtui
+
+#### For Ubuntu 16.04 
+
+Installing Etcher is Simple, just run few commands in the terminal
+
+```bash
+$ sudo apt update
+$ sudo apt install balena-etcher-electron
 ```
 
-**Navigate in nmtui using the arrow keys.**
+#### For Windows 10
 
-| **Step 1** | **Step 2** | **Step 3** |
-| ------ | ------ | ------ |
-| Select Activate CN press enter | Choose your wifi press enter | Enter password press enter|
-| <img src="https://github.com/shunyaos/shunyaface/blob/master/wiki_images/nmtui1.png" width="180"> |<img src="https://github.com/shunyaos/shunyaface/blob/master/wiki_images/nmtui2.png" width="180">|<img src="https://github.com/shunyaos/shunyaface/blob/master/wiki_images/nmtui3.png" width="180"> |
+Installing Etcher is Simple, download the executable file and Run.
 
-Once you activate the connection you can now install the **face-recognition/detection package(library)** using the commands given below: 
+1. Download [balenaEtcher](https://www.balena.io/etcher/) for Windows. 
+2. Run balenaEtcherSetup-xxx.exe
 
-```shell
-$ sudo opkg update
-$ sudo opkg install shunyaface
-```
+
+### Flash Shunya OS  
+
+1. Download [Shunya OS](http://releases.shunyaos.org/shunyaface-images/)
+1. Right click on the downloaded zip file.
+1. Click Extract here.
+1. Open Etcher.
+1. Click Select Image.
+1. You will find the Shunya OS `.img` file in the folder that we had extracted earlier. 
+1. Select `shunya-aaaa-image-xxxx.img` file.
+1. Insert SD card.
+1. Click on Flash. 
+
+This will load the micro-SD card with Shunya OS.
+
+### Booting Up with Shunya OS 
+1. Insert the micro-SD card into the board. 
+1. Connect peripherals like Keyboard, Mouse and HDMI monitor. 
+1. Connect Power Supply. 
+
+The board should boot up with Shunya OS.
+
+#### Login to Shunya
+Login with these credentials:
+
+- Username : shunya
+- Password : shunya 
+
+
 **Congrats! You have now successfully installed shunyaface**
 
 You have **2 options** now :
