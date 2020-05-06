@@ -63,6 +63,21 @@ Login with these credentials:
 
 You have **2 options** now :
 
-Option 1 : Run the example [code](https://github.com/shunyaos/shunyaface/wiki/How-to-use-face-detect-api) 
+Option 1 : Run the example codes
+1. Connect USB WebCam to the device. 
+2. For storing your face in the database
+```sh
+touch db.txt
+sudo storeFace {put your name here}
+```
+3. For Face Recognition example Run command 
+```sh
+touch db.txt
+sudo recognizeFace
+``` 
+4. For Face Detection example Run command
+```sh
+sudo detectFace
+```
 
-Option 2 : Write your own using the [api's](https://github.com/shunyaos/shunyaface/wiki/face-detection-and-recognition-api's-list-and-description)
+Option 2 : `Write your own using the api's`
