@@ -18,9 +18,12 @@ Etcher allows you to Flash Shunya OS on the micro-SD card.
 
 Installing Etcher is Simple, just run few commands in the terminal
 
-```bash
-$ sudo apt update
-$ sudo apt install balena-etcher-electron
+1. Download [balenaEtcher](https://www.balena.io/etcher/) for Ubuntu. 
+2. Run these commands 
+```sh
+unzip balena-etcher-electron-x.x.x-linux-xxx.zip
+chmod +x balena-etcher-electron-x.x.x-linux-xxx.AppImage
+./balena-etcher-electron-x.x.x-linux-xxx.AppImage
 ```
 
 #### For Windows 10
