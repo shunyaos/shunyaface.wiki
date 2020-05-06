@@ -65,17 +65,24 @@ You have **2 options** now :
 
 Option 1 : Run the example codes
 1. Connect USB WebCam to the device. 
-2. For storing your face in the database
+2. For Face Recognition example Run command 
+**Note**: For Face Recognition the program requires a database of faces to be stored in the directory where the command is run. 
+
+#### To create a blank dummy Database run command 
 ```sh
 touch db.txt
-sudo storeFace {put your name here}
 ```
-3. For Face Recognition example Run command 
+
+#### To put your own face into the database run commands
 ```sh
-touch db.txt
+touch db.txt 
+sudo storeFace { put your name here }
+```
+#### Face recognition with database present in the folder
+```sh
 sudo recognizeFace
 ``` 
-4. For Face Detection example Run command
+3. For Face Detection example Run command
 ```sh
 sudo detectFace
 ```
