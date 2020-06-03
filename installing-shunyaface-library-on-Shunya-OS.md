@@ -63,7 +63,7 @@ Login with these credentials:
 
 
 **Congrats! You have now successfully installed shunyaface**
-
+<!--
 You have **2 options** now :
 
 Option 1 : Run the example codes
@@ -90,4 +90,6 @@ sudo recognizeFace
 sudo detectFace
 ```
 
-Option 2 : `Write your own using the api's`
+Option 2 : --> 
+
+`Write your own code using the Shunya face API's`
